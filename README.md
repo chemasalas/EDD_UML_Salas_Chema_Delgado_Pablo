@@ -73,10 +73,8 @@ El nodo Join sincroniza ambos procesos antes de continuar con el registro del pe
 
 # Bibliografía
 
-[1] OMG, *Unified Modeling Language (UML) Specification*, 2023.  
+[1] OMG (Object Management Group): Consultar la especificación formal de UML en https://www.omg.org/spec/UML/.
 
-[2] M. Fowler, *UML Distilled*, Addison-Wesley, 2004.  
+[2] IBM Documentation: "UML activity diagrams", 2021. Disponible en: https://www.ibm.com/docs/en/rhapsody/9.0.1?topic=diagrams-uml-activity.
 
-[3] Draw.io / DIA, https://app.diagrams.net/  
-
-[4] GitHub Docs, https://docs.github.com/
+[3] Visual Paradigm: "UML Activity Diagram Tutorial". Disponible en: https://www.visual-paradigm.com/guide/uml/what-is-activity-diagram/.
